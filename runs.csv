@@ -1,0 +1,5 @@
+seed,hardware,seconds,questions,correct,accuracy,first_observed_step_at_25_percent,steps_with_nonzero_gradient,mean_trained_fraction,peak_policy_mib,peak_sampler_mib
+0,2x L40S,2594,1024,473,0.4619140625,50,180,0.51796875,45383,45287
+1,2x A40,1419,1024,351,0.3427734375,190,193,0.26546875,45315,45185
+2,2x L40S,2572,1024,449,0.4384765625,40,190,0.5384375,45413,45381
+3,2x L40S,2456,1024,465,0.4541015625,60,163,0.46375,45423,45289
