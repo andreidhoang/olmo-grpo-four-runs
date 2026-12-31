@@ -1,0 +1,17 @@
+{
+  "cs336_alignment/evaluation.py": "a9a41eaddbfad2336c9c4af7b5b649709d56f2a0740e031ab50f9cb6ad55e0d1",
+  "cs336_alignment/grpo.py": "2db7c4ce5d9555780be6b3461923d3c0824a2ecc78106d60fbf55e4823e3afc9",
+  "cs336_alignment/grpo_setup.py": "e7b8e4f3a9acf079159e85afaa8e3ff77a65b028d867a666665dc90d3b352936",
+  "cs336_alignment/plot_runs.py": "ad4dbf1f15cf00d2caf41148f7646a389f75778df6ab91b66d6d91a3e6a714e7",
+  "cs336_alignment/prompting_baselines.py": "7c1157306dc38a77cd61f0c8613cc638fe0bfddec7819de1137e698658fe4957",
+  "cs336_alignment/run_store.py": "7e2fc6eee981e8d0ea49ed79db8a0de607e3edd7ca2989107e00c2a8cb4d9322",
+  "cs336_alignment/train_grpo.py": "e1ade9c01bbdcddf414cd9ddadf0300a633884f07aa96ede81068d7745ea1e10",
+  "scripts/check_weight_sync.py": "82edefeb1011d33f30f5782df2a760a338c90d0079ca561bf003308248411bfa",
+  "scripts/gpu.sh": "f481a9bbb18dafd52d2ddb3e4f875e9dcd596237ccd9cd44952440f094a06c54",
+  "scripts/gpu_memory.sh": "b5d8751f44fb39f4c5b053b2016708f52f5de6c948cd8304ab32c2e68b6f4fc7",
+  "tests/adapters.py": "ab838e006d958cf6046bc1382bea88f694fd2714fa939fa09630088886b07653",
+  "tests/test_evaluation.py": "586508e8c302a80000fd15a2e6b2941620dae6356780fa4975ed9bc14be70de9",
+  "tests/test_grpo_setup.py": "f426ad7f70521fe30b2bd186a18c535bae413f0c4bc4a8b1360cac39932fa693",
+  "tests/test_plot_runs.py": "0a2010e354739b3f39f8036403e5ea7698dabae404f9439ea03ae851482d7e9d",
+  "notebooks/grpo_build.ipynb": "192cc995695ac5b38887a67b14496f40347f09baa80cf3e6c152bff49d22430b"
+}

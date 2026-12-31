@@ -2,6 +2,8 @@
 
 **OLMo-2-0425-1B on GSM8K · Experimental report**
 
+[Training code](training/README.md) · [GRPO implementation](training/src/grpo.py) · [Training loop](training/src/train_grpo.py) · [Evaluation](training/src/evaluation.py) · [Analysis](analyze.mjs)
+
 At step 40, one run solved 342 of 1,024 math problems. Another solved just three. By step 200, the run that started with three correct answers had pulled ahead, 465 to 449.
 
 We trained four copies of the same base model to see how much the learning curves differed and how often the models solved the same questions. The four runs averaged **42.43% validation accuracy** at step 200. Only **18.75% of questions** received a correct answer in all four final passes.
@@ -69,7 +71,7 @@ node analyze.mjs --write
 
 The first command checks the 84 validation measurements against the run summaries, reconstructs the agreement histogram and compares both SVGs byte for byte with [the figure generator](figures.mjs). The second command regenerates both figures. Expected output includes a mean accuracy of 42.43%, a sample standard deviation of 5.52 percentage points and 192 questions answered correctly in all four runs.
 
-[Joint outcomes](patterns.csv) count questions for each of the 16 possible combinations of accepted (1) and rejected (0) answers across the four final passes. The analysis checks that each column recovers that run’s accepted count. The public tables support aggregate verification. Raw responses, training infrastructure and model weights are outside this release.
+[Joint outcomes](patterns.csv) count questions for each of the 16 possible combinations of accepted (1) and rejected (0) answers across the four final passes. The analysis checks that each column recovers that run’s accepted count. The public tables support aggregate verification. The training source and setup instructions are included. Raw responses and model weights remain private.
 
 ## References
 

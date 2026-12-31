@@ -1,0 +1,12 @@
+/workspace/
+.DS_Store
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+/models/
+/runs/
+.prepare-*/

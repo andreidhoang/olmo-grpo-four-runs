@@ -1,0 +1,78 @@
+diff --git a/tests/adapters.py b/tests/adapters.py
+index 359075e..ed9f017 100644
+--- a/tests/adapters.py
++++ b/tests/adapters.py
+@@ -10,0 +11,2 @@
++from cs336_alignment import grpo
++
+@@ -49 +51,5 @@
+-    raise NotImplementedError
++    return grpo.tokenize_prompt_and_output(
++        prompt_strs=prompt_strs,
++        output_strs=output_strs,
++        tokenizer=tokenizer,
++    )
+@@ -85 +91,6 @@
+-    raise NotImplementedError
++    return grpo.get_response_log_probs(
++        model=model,
++        input_ids=input_ids,
++        labels=labels,
++        return_token_entropy=return_token_entropy,
++    )
+@@ -117 +128,5 @@
+-    raise NotImplementedError
++    return grpo.compute_rollout_rewards(
++        reward_fn=reward_fn,
++        rollout_responses=rollout_responses,
++        repeated_ground_truths=repeated_ground_truths,
++    )
+@@ -156 +171,7 @@
+-    raise NotImplementedError
++    return grpo.compute_group_normalized_rewards(
++        raw_rewards=raw_rewards,
++        group_size=group_size,
++        baseline=baseline,
++        advantage_eps=advantage_eps,
++        advantage_normalizer=advantage_normalizer,
++    )
+@@ -203 +224,8 @@
+-    raise NotImplementedError
++    return grpo.compute_policy_gradient_loss(
++        raw_rewards_or_advantages=raw_rewards_or_advantages,
++        policy_log_probs=policy_log_probs,
++        importance_reweighting_method=importance_reweighting_method,
++        old_log_probs=old_log_probs,
++        cliprange=cliprange,
++        response_mask=response_mask,
++    )
+@@ -235 +263,6 @@
+-    raise NotImplementedError
++    return grpo.aggregate_loss_across_microbatch(
++        per_token_policy_gradient_loss=per_token_policy_gradient_loss,
++        mask=mask,
++        loss_normalization=loss_normalization,
++        normalization_constant=normalization_constant,
++    )
+@@ -324 +357,20 @@
+-    raise NotImplementedError
++    return grpo.grpo_train_step(
++        model=model,
++        tokenizer=tokenizer,
++        optimizer=optimizer,
++        gradient_accumulation_steps=gradient_accumulation_steps,
++        max_grad_norm=max_grad_norm,
++        reward_fn=reward_fn,
++        repeated_prompts=repeated_prompts,
++        rollout_responses=rollout_responses,
++        repeated_ground_truths=repeated_ground_truths,
++        group_size=group_size,
++        baseline=baseline,
++        advantage_eps=advantage_eps,
++        advantage_normalizer=advantage_normalizer,
++        importance_reweighting_method=importance_reweighting_method,
++        old_log_probs=old_log_probs,
++        cliprange=cliprange,
++        loss_normalization=loss_normalization,
++        normalization_constant=normalization_constant,
++    )
